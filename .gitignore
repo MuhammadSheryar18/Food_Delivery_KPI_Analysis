@@ -1,0 +1,6 @@
+# Generated data is large and reproducible: python src/run_all.py --regenerate
+data/*.csv
+outputs/delivery.db
+__pycache__/
+.venv/
+.ipynb_checkpoints/
