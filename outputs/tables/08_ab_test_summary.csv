@@ -1,0 +1,5 @@
+period,experiment_group,couriers,courier_days,avg_peak_online_hours,peak_deliveries_per_courier_day,late_rate,bonus_paid_pkr
+pre,control,420,7691,3.16,5.07,0.1124,0
+pre,treatment,430,7693,2.98,4.75,0.1099,0
+experiment,control,420,7632,3.16,5.05,0.1103,0
+experiment,treatment,430,7777,3.25,5.2,0.1297,1619040

@@ -1,0 +1,13 @@
+city,service_type,completed_orders,avg_fare_pkr,revenue_per_order_pkr,courier_incentive_per_order_pkr,promo_per_order_pkr,other_costs_per_order_pkr,cm_per_order_pkr,cm_pct_of_gmv
+Islamabad,Merchant B2B,3390,269.1,21.53,9.6,15.13,2.0,-5.39,-0.02
+Faisalabad,Food & Grocery,6906,259.0,31.08,13.76,17.49,3.85,-4.02,-0.0155
+Islamabad,Parcel C2C,4277,272.3,27.23,9.71,14.61,4.38,-1.47,-0.0054
+Islamabad,Food & Grocery,9368,272.4,32.69,9.65,15.2,4.44,3.41,0.0125
+Lahore,Merchant B2B,6103,271.1,20.87,9.69,3.72,2.0,5.3,0.0195
+Karachi,Merchant B2B,5035,270.8,21.66,9.79,3.69,2.0,5.79,0.0214
+Faisalabad,Merchant B2B,2261,268.3,21.47,9.5,3.76,2.0,5.91,0.022
+Lahore,Parcel C2C,7817,270.4,26.06,10.1,3.95,4.34,7.67,0.0284
+Karachi,Parcel C2C,6188,270.5,27.05,9.72,4.23,3.92,9.18,0.0339
+Faisalabad,Parcel C2C,2835,271.8,27.18,9.88,4.41,3.68,9.2,0.0339
+Karachi,Food & Grocery,13683,270.9,32.51,9.83,4.17,3.97,14.53,0.0536
+Lahore,Food & Grocery,17002,270.6,32.48,9.73,3.85,4.36,14.54,0.0537
